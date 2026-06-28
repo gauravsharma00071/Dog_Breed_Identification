@@ -58,6 +58,10 @@ logs/
 runs/
 outputs/
 results/
+test/
+train/
+_organized/
+dataset/
 *.log
 tensorboard/
 
